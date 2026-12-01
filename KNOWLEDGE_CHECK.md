@@ -14,4 +14,5 @@ Name the Lambda function from your screenshot. Why did Chalice create this funct
 
 **Your answer:**
 
-...
+The Lambda function from the screenshot is book-analyzer-dev.
+Chalice created a new function because this lab created a separate app than lab 7, using a different `chalice deploy` command. In addition, it responds to a different trigger; in lab 7, the function was triggered by additions/changes made to the S3 bucket, in lab 10, the lambda function is triggered by an HTTP request (which is received by API Gateway). Lastly, the two functions perform different tasks; the lab 7 lambda function makes changes to the book database, whereas the lab 10 function only reads it.
